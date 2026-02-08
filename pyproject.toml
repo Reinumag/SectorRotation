@@ -1,0 +1,13 @@
+[project]
+name = "sectorrotation"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "jupyter>=1.1.1",
+    "lxml>=6.0.2",
+    "matplotlib>=3.10.8",
+    "pandas>=3.0.0",
+    "yfinance>=1.1.0",
+]

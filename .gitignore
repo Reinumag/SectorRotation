@@ -1,0 +1,12 @@
+# Generated outputs
+sector_rotation.gif
+sector_rotation.png
+sector_rotation_executed.ipynb
+
+# Cached data
+cached_data/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
